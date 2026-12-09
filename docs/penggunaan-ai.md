@@ -11,15 +11,16 @@ Claude (Anthropic), melalui aplikasi chat.
 - Keputusan desain, misalnya batas maksimal 10 komponen per mata kuliah dan penghapusan komentar pada kode.
 - Menentukan data contoh sesuai mata kuliah dan sks semester ini (6 mata kuliah), serta memeriksa tampilan berkas dokumentasi di VS Code dan meminta perbaikannya.
 - Trial and error program, melengkapi semua dokumen MD, pembuatan video
+- Penyusunan laporan.md
+- Penyusunan README.md
+- Penyusunan usulan-masalah.md
 
 ## Bagian yang dibantu AI
 | Bagian | Bentuk bantuan |
 |---|---|
-| `docs/usulan-masalah.md` | AI menyusun draf berdasarkan ide saya; bagian wawancara berasal dari hasil wawancara saya |
 | `docs/rancangan.md` | AI membantu menyusun rancangan struct dari saya, membantu drafting daftar fungsi, dan pseudocode |
 | `src/main.c` | AI mengoreksi error di kode saya, lalu kode disederhanakan dan diubah sesuai permintaan saya |
 | `docs/pengujian.md` | AI merancang 10 kasus uji dan menjalankan program untuk mengambil hasil aktual |
-| `docs/laporan.md` dan `README.md` | AI menyusun draf berdasarkan kode saya dan dokumen di atas |
 
 ## Pemahaman dan verifikasi
 - Saya sudah memahami cara kerja setiap fungsi di `src/main.c`.
