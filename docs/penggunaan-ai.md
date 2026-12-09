@@ -16,10 +16,10 @@ Claude (Anthropic), melalui aplikasi chat.
 | Bagian | Bentuk bantuan |
 |---|---|
 | `docs/usulan-masalah.md` | AI menyusun draf berdasarkan ide saya; bagian wawancara berasal dari hasil wawancara saya |
-| `docs/rancangan.md` | AI menyusun rancangan struct, daftar fungsi, dan pseudocode |
-| `src/main.c` | AI menulis kode berdasarkan rancangan, lalu kode disederhanakan dan diubah sesuai permintaan saya |
+| `docs/rancangan.md` | AI membantu menyusun rancangan struct dari saya, membantu drafting daftar fungsi, dan pseudocode |
+| `src/main.c` | AI mengoreksi error di kode saya, lalu kode disederhanakan dan diubah sesuai permintaan saya |
 | `docs/pengujian.md` | AI merancang 10 kasus uji dan menjalankan program untuk mengambil hasil aktual |
-| `docs/laporan.md` dan `README.md` | AI menyusun draf berdasarkan kode dan dokumen di atas |
+| `docs/laporan.md` dan `README.md` | AI menyusun draf berdasarkan kode saya dan dokumen di atas |
 
 ## Pemahaman dan verifikasi
 - Saya sudah memahami cara kerja setiap fungsi di `src/main.c`.
