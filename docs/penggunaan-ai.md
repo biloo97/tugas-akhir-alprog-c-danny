@@ -7,7 +7,7 @@ Claude (Anthropic), melalui aplikasi chat.
 
 ## Bagian yang dikerjakan sendiri
 - Ide proyek: pelacak nilai komponen per mata kuliah untuk menghitung UAS minimal.
-- Wawancara dengan mahasiswa Sistel angkatan 2026 pada 2 Desember 2026 (bukti empathize di `docs/usulan-masalah.md`).
+- Wawancara dengan mahasiswa MKB angkatan 2026 pada 2 Desember 2026 (bukti empathize di `docs/usulan-masalah.md`).
 - Keputusan desain, misalnya batas maksimal 10 komponen per mata kuliah dan penghapusan komentar pada kode.
 - Menentukan data contoh sesuai mata kuliah dan sks semester ini (6 mata kuliah), serta memeriksa tampilan berkas dokumentasi di VS Code dan meminta perbaikannya.
 - Trial and error program, melengkapi semua dokumen MD, pembuatan video
